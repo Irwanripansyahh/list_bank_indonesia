@@ -239,14 +239,12 @@
       <span class="key">"id"</span>: <span class="num">9</span>,
       <span class="key">"name"</span>: <span class="str">"Bank Rakyat Indonesia (BRI)"</span>,
       <span class="key">"code"</span>: <span class="str">"002"</span>,
-      <span class="key">"image_url"</span>: <span class="str">"https://cms1.atmbersama.com/storage/banks/..."</span>,
       <span class="key">"image_local"</span>: <span class="str">"images/002_Bank_Rakyat_Indonesia__BRI_.png"</span>
     <span class="key">}</span>,
     <span class="key">{</span>
       <span class="key">"id"</span>: <span class="num">2</span>,
       <span class="key">"name"</span>: <span class="str">"Bank Mandiri"</span>,
       <span class="key">"code"</span>: <span class="str">"008"</span>,
-      <span class="key">"image_url"</span>: <span class="str">"https://cms1.atmbersama.com/storage/banks/..."</span>,
       <span class="key">"image_local"</span>: <span class="str">"images/008_Bank_Mandiri.png"</span>
     <span class="key">}</span>
     <span class="null">// ... 86 bank lainnya</span>
@@ -268,8 +266,7 @@
         <tr><td><code>id</code></td><td>integer</td><td>ID unik bank</td></tr>
         <tr><td><code>name</code></td><td>string</td><td>Nama lengkap bank</td></tr>
         <tr><td><code>code</code></td><td>string</td><td>Kode bank (3 digit) untuk transfer antar bank</td></tr>
-        <tr><td><code>image_url</code></td><td>string | null</td><td>URL logo bank dari CDN ATM Bersama (online)</td></tr>
-        <tr><td><code>image_local</code></td><td>string | null</td><td>Path logo yang sudah di-download ke repo (offline, relatif dari root)</td></tr>
+        <tr><td><code>image_local</code></td><td>string | null</td><td>Path logo bank relatif dari root — gabungkan dengan BASE URL untuk dapatkan URL penuh</td></tr>
       </tbody>
     </table>
   </section>
@@ -277,19 +274,53 @@
   <section>
     <h2>Contoh Penggunaan</h2>
 
-    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">JavaScript (fetch)</h2>
-    <pre>const res = await fetch('<span id="base-url"></span>/api/list_bank.json');
+    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">JavaScript — Fetch daftar bank</h2>
+    <pre>const BASE = '<span id="base-url"></span>';
+
+const res = await fetch(`${BASE}/api/list_bank.json`);
 const { data } = await res.json();
 
 console.log(data[0]);
-// { id: 9, name: "Bank Rakyat Indonesia (BRI)", code: "002", image_url: "..." }</pre>
+// { id: 9, name: "Bank Rakyat Indonesia (BRI)", code: "002", image_local: "images/..." }</pre>
+
+    <br />
+
+    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">JavaScript — Tampilkan logo bank</h2>
+    <pre>const BASE = '<span id="base-url-img"></span>';
+
+const { data } = await fetch(`${BASE}/api/list_bank.json`).then(r => r.json());
+
+data.forEach(bank => {
+  if (!bank.image_local) return;
+  const img = document.createElement('img');
+  img.src = `${BASE}/${bank.image_local}`;
+  img.alt = bank.name;
+  img.width = 120;
+  document.body.appendChild(img);
+});</pre>
+
+    <br />
+
+    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">HTML — Tampilkan satu logo langsung</h2>
+    <pre>&lt;img src="<span id="base-url-html"></span>/images/002_Bank_Rakyat_Indonesia__BRI_.png"
+     alt="Bank Rakyat Indonesia (BRI)"
+     width="120" /&gt;</pre>
 
     <br />
 
     <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">Dart / Flutter</h2>
-    <pre>final res = await http.get(Uri.parse('<span id="base-url-dart"></span>/api/list_bank.json'));
-final List data = jsonDecode(res.body)['data'];
-print(data.first['name']); // Bank Rakyat Indonesia (BRI)</pre>
+    <pre>const base = '<span id="base-url-dart"></span>';
+
+final res = await http.get(Uri.parse('$base/api/list_bank.json'));
+final List banks = jsonDecode(res.body)['data'];
+
+// Tampilkan logo
+final bank = banks.first;
+Image.network(
+  '$base/${bank['image_local']}',
+  width: 120,
+  errorBuilder: (_, __, ___) => const Icon(Icons.account_balance),
+);</pre>
 
     <br />
 
@@ -318,6 +349,8 @@ print(data.first['name']); // Bank Rakyat Indonesia (BRI)</pre>
   const base = window.location.origin + (window.location.pathname.replace(/\/$/, '').replace(/\/index\.html$/, '') || '');
   document.getElementById('url-list').textContent = base + '/api/list_bank.json';
   document.getElementById('base-url').textContent = base;
+  document.getElementById('base-url-img').textContent = base;
+  document.getElementById('base-url-html').textContent = base;
   document.getElementById('base-url-dart').textContent = base;
   document.getElementById('base-url-curl').textContent = base;
 
