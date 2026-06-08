@@ -1,0 +1,535 @@
+{
+  "status": "success",
+  "source": "ATM Bersama (https://atmbersama.com/banks)",
+  "total": 88,
+  "data": [
+    {
+      "id": 9,
+      "name": "Bank Rakyat Indonesia (BRI)",
+      "code": "002",
+      "image_local": "images/002_Bank_Rakyat_Indonesia__BRI_.png"
+    },
+    {
+      "id": 2,
+      "name": "Bank Mandiri",
+      "code": "008",
+      "image_local": "images/008_Bank_Mandiri.png"
+    },
+    {
+      "id": 3,
+      "name": "Bank Negara Indonesia (BNI)",
+      "code": "009",
+      "image_local": "images/009_Bank_Negara_Indonesia__BNI_.png"
+    },
+    {
+      "id": 41,
+      "name": "PT Bank Danamon Indonesia Tbk.",
+      "code": "011",
+      "image_local": "images/011_PT_Bank_Danamon_Indonesia_Tbk..png"
+    },
+    {
+      "id": 62,
+      "name": "PT Bank Permata Tbk.",
+      "code": "013",
+      "image_local": "images/013_PT_Bank_Permata_Tbk..png"
+    },
+    {
+      "id": 24,
+      "name": "Bank Central Asia",
+      "code": "014",
+      "image_local": "images/014_Bank_Central_Asia.png"
+    },
+    {
+      "id": 51,
+      "name": "PT Bank Maybank Indonesia Tbk.",
+      "code": "016",
+      "image_local": "images/016_PT_Bank_Maybank_Indonesia_Tbk..png"
+    },
+    {
+      "id": 61,
+      "name": "PT Bank Panin Tbk.",
+      "code": "019",
+      "image_local": "images/019_PT_Bank_Panin_Tbk..png"
+    },
+    {
+      "id": 40,
+      "name": "PT Bank CIMB Niaga Tbk",
+      "code": "022",
+      "image_local": "images/022_PT_Bank_CIMB_Niaga_Tbk.png"
+    },
+    {
+      "id": 69,
+      "name": "PT Bank UOB Indonesia",
+      "code": "023",
+      "image_local": "images/023_PT_Bank_UOB_Indonesia.png"
+    },
+    {
+      "id": 58,
+      "name": "PT Bank OCBC NISP Tbk.",
+      "code": "028",
+      "image_local": "images/028_PT_Bank_OCBC_NISP_Tbk..png"
+    },
+    {
+      "id": 95,
+      "name": "PT BPR Danagung Abadi",
+      "code": "028",
+      "image_local": "images/028_PT_BPR_Danagung_Abadi.png"
+    },
+    {
+      "id": 96,
+      "name": "PT BPR Danagung Bakti",
+      "code": "028",
+      "image_local": "images/028_PT_BPR_Danagung_Bakti.png"
+    },
+    {
+      "id": 97,
+      "name": "PT BPR Danagung Ramulti",
+      "code": "028",
+      "image_local": "images/028_PT_BPR_Danagung_Ramulti.png"
+    },
+    {
+      "id": 83,
+      "name": "Citibank NA",
+      "code": "031",
+      "image_local": "images/031_Citibank_NA.png"
+    },
+    {
+      "id": 22,
+      "name": "Bank Artha Graha",
+      "code": "037",
+      "image_local": "images/037_Bank_Artha_Graha.png"
+    },
+    {
+      "id": 33,
+      "name": "Bank of Tokyo-Mutsubishi UFJ",
+      "code": "042",
+      "image_local": null
+    },
+    {
+      "id": 87,
+      "name": "PT Bank DBS Indonesia",
+      "code": "046",
+      "image_local": "images/046_PT_Bank_DBS_Indonesia.png"
+    },
+    {
+      "id": 93,
+      "name": "PT Standard Chartered Bank Indonesia",
+      "code": "050",
+      "image_local": "images/050_PT_Standard_Chartered_Bank_Indonesia.png"
+    },
+    {
+      "id": 85,
+      "name": "PT Bank Capital Indonesia Tbk",
+      "code": "054",
+      "image_local": "images/054_PT_Bank_Capital_Indonesia_Tbk.png"
+    },
+    {
+      "id": 84,
+      "name": "PT Bank ANZ Indonesia",
+      "code": "061",
+      "image_local": "images/061_PT_Bank_ANZ_Indonesia.png"
+    },
+    {
+      "id": 90,
+      "name": "PT Bank of China Indonesia",
+      "code": "069",
+      "image_local": "images/069_PT_Bank_of_China_Indonesia.png"
+    },
+    {
+      "id": 39,
+      "name": "PT Bank Bumi Arta Tbk",
+      "code": "076",
+      "image_local": "images/076_PT_Bank_Bumi_Arta_Tbk.png"
+    },
+    {
+      "id": 88,
+      "name": "PT Bank HSBC Indonesia",
+      "code": "087",
+      "image_local": "images/087_PT_Bank_HSBC_Indonesia.png"
+    },
+    {
+      "id": 47,
+      "name": "PT Bank Jtrust Indonesia Tbk.",
+      "code": "095",
+      "image_local": "images/095_PT_Bank_Jtrust_Indonesia_Tbk..png"
+    },
+    {
+      "id": 10,
+      "name": "Bank BJB",
+      "code": "110",
+      "image_local": "images/110_Bank_BJB.png"
+    },
+    {
+      "id": 11,
+      "name": "Bank Jakarta",
+      "code": "111",
+      "image_local": "images/111_Bank_Jakarta.png"
+    },
+    {
+      "id": 12,
+      "name": "Bank BPD D.I.Y",
+      "code": "112",
+      "image_local": "images/112_Bank_BPD_D.I.Y.png"
+    },
+    {
+      "id": 13,
+      "name": "Bank Jateng",
+      "code": "113",
+      "image_local": "images/113_Bank_Jateng.png"
+    },
+    {
+      "id": 14,
+      "name": "Bank Jatim",
+      "code": "114",
+      "image_local": "images/114_Bank_Jatim.png"
+    },
+    {
+      "id": 15,
+      "name": "Bank Jambi",
+      "code": "115",
+      "image_local": "images/115_Bank_Jambi.png"
+    },
+    {
+      "id": 16,
+      "name": "Bank Aceh",
+      "code": "116",
+      "image_local": "images/116_Bank_Aceh.png"
+    },
+    {
+      "id": 17,
+      "name": "Bank Sumut",
+      "code": "117",
+      "image_local": "images/117_Bank_Sumut.png"
+    },
+    {
+      "id": 18,
+      "name": "Bank Sumbar",
+      "code": "118",
+      "image_local": "images/118_Bank_Sumbar.png"
+    },
+    {
+      "id": 19,
+      "name": "Bank Kepri",
+      "code": "119",
+      "image_local": "images/119_Bank_Kepri.png"
+    },
+    {
+      "id": 20,
+      "name": "Bank Sumsel and Babel",
+      "code": "120",
+      "image_local": "images/120_Bank_Sumsel_and_Babel.png"
+    },
+    {
+      "id": 59,
+      "name": "PT Bank of India Indonesia Tbk.",
+      "code": "146",
+      "image_local": "images/146_PT_Bank_of_India_Indonesia_Tbk..png"
+    },
+    {
+      "id": 78,
+      "name": "PT Bank Muamalat Indonesia Tbk",
+      "code": "147",
+      "image_local": "images/147_PT_Bank_Muamalat_Indonesia_Tbk.png"
+    },
+    {
+      "id": 54,
+      "name": "PT Bank Mestika Dharma Tbk.",
+      "code": "151",
+      "image_local": "images/151_PT_Bank_Mestika_Dharma_Tbk..png"
+    },
+    {
+      "id": 91,
+      "name": "PT Bank Shinhan Indonesia",
+      "code": "152",
+      "image_local": "images/152_PT_Bank_Shinhan_Indonesia.png"
+    },
+    {
+      "id": 67,
+      "name": "PT Bank Sinarmas Tbk.",
+      "code": "153",
+      "image_local": "images/153_PT_Bank_Sinarmas_Tbk..png"
+    },
+    {
+      "id": 27,
+      "name": "Bank Maspion",
+      "code": "157",
+      "image_local": "images/157_Bank_Maspion.png"
+    },
+    {
+      "id": 42,
+      "name": "PT Bank Ganesha Tbk",
+      "code": "161",
+      "image_local": "images/161_PT_Bank_Ganesha_Tbk.png"
+    },
+    {
+      "id": 43,
+      "name": "PT Bank ICBC Indonesia",
+      "code": "164",
+      "image_local": "images/164_PT_Bank_ICBC_Indonesia.png"
+    },
+    {
+      "id": 63,
+      "name": "PT Bank QNB Indonesia Tbk.",
+      "code": "167",
+      "image_local": "images/167_PT_Bank_QNB_Indonesia_Tbk..png"
+    },
+    {
+      "id": 1,
+      "name": "Bank BTN",
+      "code": "200",
+      "image_local": "images/200_Bank_BTN.png"
+    },
+    {
+      "id": 92,
+      "name": "PT Bank Woori Saudara Indonesia",
+      "code": "212",
+      "image_local": "images/212_PT_Bank_Woori_Saudara_Indonesia.png"
+    },
+    {
+      "id": 68,
+      "name": "PT Bank Tabungan Pensiunan Nasional Tbk.",
+      "code": "213",
+      "image_local": "images/213_PT_Bank_Tabungan_Pensiunan_Nasional_Tbk..png"
+    },
+    {
+      "id": 77,
+      "name": "PT Bank Jabar Banten Syariah",
+      "code": "425",
+      "image_local": "images/425_PT_Bank_Jabar_Banten_Syariah.png"
+    },
+    {
+      "id": 53,
+      "name": "PT Bank Mega Tbk.",
+      "code": "426",
+      "image_local": "images/426_PT_Bank_Mega_Tbk..png"
+    },
+    {
+      "id": 48,
+      "name": "PT Bank KB Bukopin Tbk.",
+      "code": "441",
+      "image_local": "images/441_PT_Bank_KB_Bukopin_Tbk..png"
+    },
+    {
+      "id": 80,
+      "name": "PT Bank Syariah Indonesia Tbk",
+      "code": "451",
+      "image_local": "images/451_PT_Bank_Syariah_Indonesia_Tbk.png"
+    },
+    {
+      "id": 26,
+      "name": "Bank Jasa Jakarta",
+      "code": "472",
+      "image_local": "images/472_Bank_Jasa_Jakarta.png"
+    },
+    {
+      "id": 49,
+      "name": "PT Bank KEB Hana Indonesia",
+      "code": "484",
+      "image_local": "images/484_PT_Bank_KEB_Hana_Indonesia.png"
+    },
+    {
+      "id": 55,
+      "name": "PT Bank MNC Internasional Tbk",
+      "code": "485",
+      "image_local": "images/485_PT_Bank_MNC_Internasional_Tbk.png"
+    },
+    {
+      "id": 57,
+      "name": "PT Bank Neo Commerce Tbk.",
+      "code": "490",
+      "image_local": "images/490_PT_Bank_Neo_Commerce_Tbk..png"
+    },
+    {
+      "id": 64,
+      "name": "PT Bank Raya Tbk.",
+      "code": "494",
+      "image_local": "images/494_PT_Bank_Raya_Tbk..png"
+    },
+    {
+      "id": 29,
+      "name": "Bank SBI Indonesia (Indomonex)",
+      "code": "498",
+      "image_local": "images/498_Bank_SBI_Indonesia__Indomonex_.png"
+    },
+    {
+      "id": 28,
+      "name": "Bank Royal",
+      "code": "501",
+      "image_local": "images/501_Bank_Royal.png"
+    },
+    {
+      "id": 56,
+      "name": "PT Bank Nationalnobu Tbk.",
+      "code": "503",
+      "image_local": "images/503_PT_Bank_Nationalnobu_Tbk..png"
+    },
+    {
+      "id": 81,
+      "name": "PT Bank Syariah Mega Indonesia",
+      "code": "506",
+      "image_local": "images/506_PT_Bank_Syariah_Mega_Indonesia.png"
+    },
+    {
+      "id": 44,
+      "name": "PT Bank Ina Perdana Tbk",
+      "code": "513",
+      "image_local": "images/513_PT_Bank_Ina_Perdana_Tbk.png"
+    },
+    {
+      "id": 79,
+      "name": "PT Bank Panin Dubai Syariah Tbk",
+      "code": "517",
+      "image_local": "images/517_PT_Bank_Panin_Dubai_Syariah_Tbk.png"
+    },
+    {
+      "id": 76,
+      "name": "PT Bank Bukopin Syariah",
+      "code": "521",
+      "image_local": "images/521_PT_Bank_Bukopin_Syariah.png"
+    },
+    {
+      "id": 65,
+      "name": "PT Bank Sahabat Sampoerna",
+      "code": "523",
+      "image_local": "images/523_PT_Bank_Sahabat_Sampoerna.png"
+    },
+    {
+      "id": 60,
+      "name": "PT Bank Oke Indonesia Tbk.",
+      "code": "526",
+      "image_local": "images/526_PT_Bank_Oke_Indonesia_Tbk..png"
+    },
+    {
+      "id": 66,
+      "name": "PT Bank Seabank Indonesia",
+      "code": "535",
+      "image_local": "images/535_PT_Bank_Seabank_Indonesia.png"
+    },
+    {
+      "id": 23,
+      "name": "Bank BCA Syariah",
+      "code": "536",
+      "image_local": "images/536_Bank_BCA_Syariah.png"
+    },
+    {
+      "id": 46,
+      "name": "PT Bank Jago Tbk",
+      "code": "542",
+      "image_local": "images/542_PT_Bank_Jago_Tbk.png"
+    },
+    {
+      "id": 82,
+      "name": "PT Bank Tabungan Pensiunan Nasional Syariah",
+      "code": "547",
+      "image_local": "images/547_PT_Bank_Tabungan_Pensiunan_Nasional_Syariah.png"
+    },
+    {
+      "id": 52,
+      "name": "PT Bank Mayora",
+      "code": "553",
+      "image_local": "images/553_PT_Bank_Mayora.png"
+    },
+    {
+      "id": 45,
+      "name": "PT Bank Index Selindo",
+      "code": "555",
+      "image_local": "images/555_PT_Bank_Index_Selindo.png"
+    },
+    {
+      "id": 31,
+      "name": "Bank CNB",
+      "code": "559",
+      "image_local": "images/559_Bank_CNB.png"
+    },
+    {
+      "id": 50,
+      "name": "PT Bank Mandiri Taspen Pos",
+      "code": "564",
+      "image_local": "images/564_PT_Bank_Mandiri_Taspen_Pos.png"
+    },
+    {
+      "id": 30,
+      "name": "Bank Victoria International",
+      "code": "566",
+      "image_local": "images/566_Bank_Victoria_International.png"
+    },
+    {
+      "id": 32,
+      "name": "Bank Harda International",
+      "code": "567",
+      "image_local": "images/567_Bank_Harda_International.png"
+    },
+    {
+      "id": 38,
+      "name": "PT Allo Bank Indonesia Tbk",
+      "code": "567",
+      "image_local": "images/567_PT_Allo_Bank_Indonesia_Tbk.png"
+    },
+    {
+      "id": 99,
+      "name": "PT BPR Supra Artapersada",
+      "code": "600",
+      "image_local": "images/600_PT_BPR_Supra_Artapersada.png"
+    },
+    {
+      "id": 103,
+      "name": "PT BPR Dana Nusantara",
+      "code": "628",
+      "image_local": "images/628_PT_BPR_Dana_Nusantara.png"
+    },
+    {
+      "id": 98,
+      "name": "PT BPR Karyajatnika Sadaya",
+      "code": "688",
+      "image_local": "images/688_PT_BPR_Karyajatnika_Sadaya.png"
+    },
+    {
+      "id": 21,
+      "name": "Altopay",
+      "code": "700",
+      "image_local": "images/700_Altopay.png"
+    },
+    {
+      "id": 101,
+      "name": "PT Indosat Tbk",
+      "code": "789",
+      "image_local": "images/789_PT_Indosat_Tbk.png"
+    },
+    {
+      "id": 94,
+      "name": " PT BPR Eka Bumi Artha",
+      "code": "867",
+      "image_local": "images/867__PT_BPR_Eka_Bumi_Artha.png"
+    },
+    {
+      "id": 100,
+      "name": "PT Fintek Karya Nusantara",
+      "code": "911",
+      "image_local": "images/911_PT_Fintek_Karya_Nusantara.png"
+    },
+    {
+      "id": 89,
+      "name": "PT Bank IBK Indonesia, Tbk.",
+      "code": "945",
+      "image_local": "images/945_PT_Bank_IBK_Indonesia__Tbk..png"
+    },
+    {
+      "id": 75,
+      "name": "PT Bank Aladin Syariah Tbk",
+      "code": "947",
+      "image_local": "images/947_PT_Bank_Aladin_Syariah_Tbk.png"
+    },
+    {
+      "id": 25,
+      "name": "Bank Chinatrust Indonesia",
+      "code": "949",
+      "image_local": "images/949_Bank_Chinatrust_Indonesia.png"
+    },
+    {
+      "id": 86,
+      "name": "PT Bank Commonwealth",
+      "code": "950",
+      "image_local": "images/950_PT_Bank_Commonwealth.png"
+    }
+  ]
+}

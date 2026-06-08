@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Kode Bank Indonesia</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3a5f 0%, #0f172a 100%);
+      border-bottom: 1px solid #1e40af44;
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: #60a5fa;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      color: #94a3b8;
+      font-size: 1.05rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #1e40af;
+      color: #bfdbfe;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.2rem 0.7rem;
+      border-radius: 999px;
+      margin-top: 0.8rem;
+      letter-spacing: 0.05em;
+    }
+
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    section { margin-bottom: 3rem; }
+
+    h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #93c5fd;
+      margin-bottom: 1rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid #1e3a5f;
+    }
+
+    .endpoint-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .method-get {
+      display: inline-block;
+      background: #064e3b;
+      color: #6ee7b7;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      margin-right: 0.6rem;
+      font-family: monospace;
+    }
+
+    .endpoint-url {
+      font-family: "JetBrains Mono", "Fira Code", monospace;
+      font-size: 0.95rem;
+      color: #f8fafc;
+    }
+
+    .endpoint-desc {
+      color: #94a3b8;
+      font-size: 0.9rem;
+      margin-top: 0.5rem;
+    }
+
+    pre {
+      background: #0f172a;
+      border: 1px solid #1e3a5f;
+      border-radius: 8px;
+      padding: 1.2rem;
+      overflow-x: auto;
+      font-family: "JetBrains Mono", "Fira Code", monospace;
+      font-size: 0.85rem;
+      line-height: 1.7;
+    }
+
+    .key   { color: #7dd3fc; }
+    .str   { color: #86efac; }
+    .num   { color: #fbbf24; }
+    .null  { color: #f87171; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+
+    th {
+      text-align: left;
+      padding: 0.6rem 1rem;
+      background: #1e3a5f;
+      color: #bfdbfe;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 0.6rem 1rem;
+      border-bottom: 1px solid #1e293b;
+      color: #cbd5e1;
+    }
+
+    td code {
+      background: #0f172a;
+      padding: 0.15rem 0.4rem;
+      border-radius: 4px;
+      font-size: 0.82rem;
+      color: #86efac;
+      font-family: monospace;
+    }
+
+    .copy-btn {
+      float: right;
+      background: #1e40af;
+      color: #bfdbfe;
+      border: none;
+      border-radius: 5px;
+      padding: 0.35rem 0.8rem;
+      font-size: 0.78rem;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .copy-btn:hover { background: #2563eb; }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+
+    .stat-card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 1.2rem;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #60a5fa;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-top: 0.25rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #475569;
+      font-size: 0.85rem;
+      border-top: 1px solid #1e293b;
+    }
+
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>API Kode Bank Indonesia</h1>
+  <p>Static API daftar kode bank Indonesia · Data dari ATM Bersama</p>
+  <span class="badge">FREE · NO AUTH · JSON</span>
+</header>
+
+<main>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-number">88</div>
+      <div class="stat-label">Total Bank</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">1</div>
+      <div class="stat-label">Endpoint</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">JSON</div>
+      <div class="stat-label">Format</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>Endpoint</h2>
+
+    <div class="endpoint-card">
+      <span class="method-get">GET</span>
+      <span class="endpoint-url" id="url-list">/api/list_bank.json</span>
+      <button class="copy-btn" onclick="copyUrl('url-list')">Copy</button>
+      <div class="endpoint-desc">Mengembalikan daftar lengkap semua bank di Indonesia beserta kode dan logo.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Contoh Response</h2>
+    <pre><span class="key">{</span>
+  <span class="key">"status"</span>: <span class="str">"success"</span>,
+  <span class="key">"source"</span>: <span class="str">"ATM Bersama (https://atmbersama.com/banks)"</span>,
+  <span class="key">"total"</span>: <span class="num">88</span>,
+  <span class="key">"data"</span>: [
+    <span class="key">{</span>
+      <span class="key">"id"</span>: <span class="num">9</span>,
+      <span class="key">"name"</span>: <span class="str">"Bank Rakyat Indonesia (BRI)"</span>,
+      <span class="key">"code"</span>: <span class="str">"002"</span>,
+      <span class="key">"image_url"</span>: <span class="str">"https://cms1.atmbersama.com/storage/banks/..."</span>,
+      <span class="key">"image_local"</span>: <span class="str">"images/002_Bank_Rakyat_Indonesia__BRI_.png"</span>
+    <span class="key">}</span>,
+    <span class="key">{</span>
+      <span class="key">"id"</span>: <span class="num">2</span>,
+      <span class="key">"name"</span>: <span class="str">"Bank Mandiri"</span>,
+      <span class="key">"code"</span>: <span class="str">"008"</span>,
+      <span class="key">"image_url"</span>: <span class="str">"https://cms1.atmbersama.com/storage/banks/..."</span>,
+      <span class="key">"image_local"</span>: <span class="str">"images/008_Bank_Mandiri.png"</span>
+    <span class="key">}</span>
+    <span class="null">// ... 86 bank lainnya</span>
+  ]
+<span class="key">}</span></pre>
+  </section>
+
+  <section>
+    <h2>Field Response</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Field</th>
+          <th>Tipe</th>
+          <th>Keterangan</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><code>id</code></td><td>integer</td><td>ID unik bank</td></tr>
+        <tr><td><code>name</code></td><td>string</td><td>Nama lengkap bank</td></tr>
+        <tr><td><code>code</code></td><td>string</td><td>Kode bank (3 digit) untuk transfer antar bank</td></tr>
+        <tr><td><code>image_url</code></td><td>string | null</td><td>URL logo bank dari CDN ATM Bersama (online)</td></tr>
+        <tr><td><code>image_local</code></td><td>string | null</td><td>Path logo yang sudah di-download ke repo (offline, relatif dari root)</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Contoh Penggunaan</h2>
+
+    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">JavaScript (fetch)</h2>
+    <pre>const res = await fetch('<span id="base-url"></span>/api/list_bank.json');
+const { data } = await res.json();
+
+console.log(data[0]);
+// { id: 9, name: "Bank Rakyat Indonesia (BRI)", code: "002", image_url: "..." }</pre>
+
+    <br />
+
+    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">Dart / Flutter</h2>
+    <pre>final res = await http.get(Uri.parse('<span id="base-url-dart"></span>/api/list_bank.json'));
+final List data = jsonDecode(res.body)['data'];
+print(data.first['name']); // Bank Rakyat Indonesia (BRI)</pre>
+
+    <br />
+
+    <h2 style="font-size:1rem; color:#64748b; border:none; margin-bottom:0.5rem;">cURL</h2>
+    <pre>curl <span id="base-url-curl"></span>/api/list_bank.json</pre>
+  </section>
+
+  <section>
+    <h2>Catatan</h2>
+    <ul style="list-style: disc; padding-left: 1.5rem; color: #94a3b8; font-size: 0.9rem; line-height: 2;">
+      <li>Data bersumber dari <a href="https://atmbersama.com/banks" target="_blank">ATM Bersama</a> (PT Artajasa Pembayaran Elektronis)</li>
+      <li>API ini bersifat statis — data diperbarui secara manual</li>
+      <li>Tidak memerlukan autentikasi / API key</li>
+      <li>CORS diizinkan (GitHub Pages)</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  Data dari <a href="https://atmbersama.com/banks" target="_blank">ATM Bersama</a> &mdash;
+  Dibuat dengan GitHub Pages
+</footer>
+
+<script>
+  const base = window.location.origin + (window.location.pathname.replace(/\/$/, '').replace(/\/index\.html$/, '') || '');
+  document.getElementById('url-list').textContent = base + '/api/list_bank.json';
+  document.getElementById('base-url').textContent = base;
+  document.getElementById('base-url-dart').textContent = base;
+  document.getElementById('base-url-curl').textContent = base;
+
+  function copyUrl(id) {
+    navigator.clipboard.writeText(document.getElementById(id).textContent);
+    const btn = event.target;
+    btn.textContent = 'Copied!';
+    setTimeout(() => btn.textContent = 'Copy', 1500);
+  }
+</script>
+
+</body>
+</html>

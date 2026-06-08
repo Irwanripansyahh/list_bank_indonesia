@@ -1,0 +1,26 @@
+name: Update Bank Data
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"  # Setiap Senin pukul 00:00 UTC
+  workflow_dispatch:       # Bisa dijalankan manual
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch & process bank data
+        run: python3 scripts/scrape.py
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add api/ images/
+          git diff --staged --quiet || git commit -m "chore: update bank data [$(date -u +%Y-%m-%d)]"
+          git push
