@@ -1,7 +1,7 @@
 {
   "status": "success",
   "source": "ATM Bersama (https://atmbersama.com/banks)",
-  "total": 88,
+  "total": 87,
   "data": [
     {
       "id": 9,
@@ -524,12 +524,6 @@
       "name": "Bank Chinatrust Indonesia",
       "code": "949",
       "image_local": "images/949_Bank_Chinatrust_Indonesia.png"
-    },
-    {
-      "id": 86,
-      "name": "PT Bank Commonwealth",
-      "code": "950",
-      "image_local": "images/950_PT_Bank_Commonwealth.png"
     }
   ]
 }
